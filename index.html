@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>keyrings — 캐릭터 키링 스토어</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-note">신규 회원 가입 시 전 상품 무료배송 · 일부 상품 제외</div>
+
+  <header class="header">
+    <a class="logo" href="#">keyrings</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#new">NEW</a>
+      <a href="#shop">SHOP</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-toggle" aria-label="검색 열기">⌕</button>
+      <button class="icon-button cart-toggle" aria-label="장바구니 열기">Bag <span class="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <div class="search-panel" aria-hidden="true">
+    <div class="search-box">
+      <span aria-hidden="true">⌕</span>
+      <input class="search-input" type="search" placeholder="상품명을 입력하세요" aria-label="상품 검색">
+      <button class="search-close" aria-label="검색 닫기">×</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="new">
+      <div class="hero-copy">
+        <p class="eyebrow">신상 캐릭터 키링 공개</p>
+        <h1><em>New</em> Keyring</h1>
+        <p class="hero-text">매일 가방에 들고 다닐<br>작고 귀여운 친구들을 만나보세요.</p>
+        <a class="cta" href="#shop">컬렉션 보기 <span>→</span></a>
+      </div>
+
+      <div class="vending-wrap" aria-label="캐릭터 키링 자판기">
+        <div class="heart heart-left">♥</div>
+        <div class="heart heart-right">♥</div>
+        <div class="vending-machine">
+          <div class="machine-top">
+            <span class="machine-badge">미리굿즈</span>
+            <span>신상 캐릭터 키링 공개</span>
+          </div>
+          <div class="machine-window">
+            <div class="character-grid">
+              <article class="character-card">
+                <span class="number">1</span>
+                <div class="toy bunny">🐰</div>
+                <div class="keyring-chain"></div>
+              </article>
+              <article class="character-card">
+                <span class="number">2</span>
+                <div class="toy bear">🧸</div>
+                <div class="keyring-chain"></div>
+              </article>
+              <article class="character-card">
+                <span class="number">3</span>
+                <div class="toy raccoon">🦝</div>
+                <div class="keyring-chain"></div>
+              </article>
+              <article class="character-card">
+                <span class="number">4</span>
+                <div class="toy puppy">🐶</div>
+                <div class="keyring-chain"></div>
+              </article>
+            </div>
+          </div>
+          <div class="machine-side">
+            <div class="side-star">☆</div>
+            <div class="slot"></div>
+            <div class="keypad">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="coin-slot"></div>
+          </div>
+        </div>
+        <div class="price-sticker">럭키 키링 4종<br><strong>25,000원</strong></div>
+      </div>
+    </section>
+
+    <section class="shop" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BEST FRIENDS</p>
+          <h2>인형 키링 컬렉션</h2>
+        </div>
+        <div class="filters" aria-label="상품 분류">
+          <button class="active" data-filter="all">전체</button>
+          <button data-filter="animal">동물</button>
+          <button data-filter="character">캐릭터</button>
+          <button data-filter="object">소품</button>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="animal">
+          <div class="product-image pink"><span class="rank">01</span><div class="product-toy">🐰</div></div>
+          <div class="product-info"><div><h3>러블리 버니 키링</h3><p>분홍 토끼 인형</p></div><strong>18,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="character">
+          <div class="product-image blue"><span class="rank">02</span><div class="product-toy">🧸</div></div>
+          <div class="product-info"><div><h3>미스터 블루 키링</h3><p>블루 미니 베어</p></div><strong>20,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image silver"><span class="rank">03</span><div class="product-toy">🦝</div></div>
+          <div class="product-info"><div><h3>라쿤 셀카 키링</h3><p>실버 스트랩 라쿤</p></div><strong>19,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="character">
+          <div class="product-image cream"><span class="rank">04</span><div class="product-toy">🐶</div></div>
+          <div class="product-info"><div><h3>말랑 퍼피 키링</h3><p>크림 컬러 퍼피</p></div><strong>18,500원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image coral"><span class="rank">05</span><div class="daily-keyring"><span class="daily-ring"></span><span class="daily-toy cat-face">🐱</span></div></div>
+          <div class="product-info"><div><h3>화이트 캣 키링</h3><p>피치 카드 하얀 고양이</p></div><strong>15,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image ivory"><span class="rank">06</span><div class="daily-keyring"><span class="daily-chain"></span><span class="daily-toy">🐻</span></div></div>
+          <div class="product-info"><div><h3>베이비 베어 키링</h3><p>아이보리 곰돌이</p></div><strong>16,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image lavender"><span class="rank">07</span><div class="daily-keyring"><span class="daily-ring"></span><span class="daily-toy">🐶</span></div></div>
+          <div class="product-info"><div><h3>달마시안 키링</h3><p>라벤더 카드 달마시안</p></div><strong>16,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="character">
+          <div class="product-image rose"><span class="rank">08</span><div class="daily-keyring"><span class="daily-chain"></span><span class="daily-toy clover">☘️</span></div></div>
+          <div class="product-info"><div><h3>러블리 클로버 키링</h3><p>핑크 펠트 네잎클로버</p></div><strong>14,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="character">
+          <div class="product-image soft-pink"><span class="rank">09</span><div class="daily-keyring"><span class="daily-chain"></span><span class="daily-toy heart">♥</span></div></div>
+          <div class="product-info"><div><h3>러브 하트 키링</h3><p>라일락 펠트 하트</p></div><strong>14,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="character">
+          <div class="product-image mint"><span class="rank">10</span><div class="daily-keyring"><span class="daily-chain"></span><span class="daily-toy acorn">●</span></div></div>
+          <div class="product-info"><div><h3>스위트 아콘 키링</h3><p>민트 카드 도토리 모양</p></div><strong>14,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-peach"><span class="rank">11</span><div class="animal-keyring"><span>🦊</span></div></div>
+          <div class="product-info"><div><h3>코코 여우 키링</h3><p>복슬복슬 오렌지 여우</p></div><strong>17,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-green"><span class="rank">12</span><div class="animal-keyring"><span>🐸</span></div></div>
+          <div class="product-info"><div><h3>포포 개구리 키링</h3><p>초록 미니 개구리</p></div><strong>16,500원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-yellow"><span class="rank">13</span><div class="animal-keyring"><span>🐥</span></div></div>
+          <div class="product-info"><div><h3>삐삐 병아리 키링</h3><p>노란 아기 병아리</p></div><strong>15,500원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-lavender"><span class="rank">14</span><div class="animal-keyring"><span>🐼</span></div></div>
+          <div class="product-info"><div><h3>보보 판다 키링</h3><p>라벤더 사랑스러운 판다</p></div><strong>18,500원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-coral"><span class="rank">15</span><div class="animal-keyring"><span>🐹</span></div></div>
+          <div class="product-info"><div><h3>쿠쿠 햄스터 키링</h3><p>살구빛 미니 햄스터</p></div><strong>16,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-blue"><span class="rank">16</span><div class="animal-keyring"><span>🐧</span></div></div>
+          <div class="product-info"><div><h3>핑핑 펭귄 키링</h3><p>하늘색 아기 펭귄</p></div><strong>17,500원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-brown"><span class="rank">17</span><div class="animal-keyring"><span>🦥</span></div></div>
+          <div class="product-info"><div><h3>슬로 나무늘보 키링</h3><p>브라운 느긋한 나무늘보</p></div><strong>19,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-mint"><span class="rank">18</span><div class="animal-keyring"><span>🦜</span></div></div>
+          <div class="product-info"><div><h3>루루 앵무 키링</h3><p>민트 컬러 앵무새</p></div><strong>17,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-pink"><span class="rank">19</span><div class="animal-keyring"><span>🐙</span></div></div>
+          <div class="product-info"><div><h3>오오 문어 키링</h3><p>분홍 말랑 문어</p></div><strong>16,500원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="animal">
+          <div class="product-image animal-cream"><span class="rank">20</span><div class="animal-keyring"><span>🦔</span></div></div>
+          <div class="product-info"><div><h3>소소 고슴도치 키링</h3><p>크림빛 작은 고슴도치</p></div><strong>18,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="object">
+          <div class="product-image object-yellow"><span class="rank">21</span><div class="object-keyring"><span>☀️</span></div></div>
+          <div class="product-info"><div><h3>해님 키링</h3><p>노란 햇살 해 모양</p></div><strong>13,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="object">
+          <div class="product-image object-blue"><span class="rank">22</span><div class="object-keyring"><span>🌙</span></div></div>
+          <div class="product-info"><div><h3>달님 키링</h3><p>밤하늘 보름달 모양</p></div><strong>13,500원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="object">
+          <div class="product-image object-silver"><span class="rank">23</span><div class="object-keyring"><span>⭐</span></div></div>
+          <div class="product-info"><div><h3>별빛 키링</h3><p>은빛 반짝이 별 모양</p></div><strong>13,500원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="object">
+          <div class="product-image flower-pink"><span class="rank">24</span><div class="object-keyring"><span>🌸</span></div></div>
+          <div class="product-info"><div><h3>핑크 벚꽃 키링</h3><p>말랑 핑크 벚꽃 펠트</p></div><strong>14,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="object">
+          <div class="product-image flower-yellow"><span class="rank">25</span><div class="object-keyring"><span>🌼</span></div></div>
+          <div class="product-info"><div><h3>데이지 키링</h3><p>노란 데이지 모양</p></div><strong>14,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="object">
+          <div class="product-image flower-purple"><span class="rank">26</span><div class="object-keyring"><span>🌷</span></div></div>
+          <div class="product-info"><div><h3>튤립 키링</h3><p>보라 튤립 펠트</p></div><strong>14,500원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="object">
+          <div class="product-image object-coral"><span class="rank">27</span><div class="object-keyring"><span>👓</span></div></div>
+          <div class="product-info"><div><h3>하트 안경 키링</h3><p>코랄 컬러 미니 안경</p></div><strong>15,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+        <article class="product-card" data-category="object">
+          <div class="product-image object-mint"><span class="rank">28</span><div class="object-keyring"><span>🎒</span></div></div>
+          <div class="product-info"><div><h3>미니 책가방 키링</h3><p>민트 컬러 미니 백팩</p></div><strong>16,000원</strong></div>
+          <button class="add-cart">담기</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">KEYRINGS STORY</p>
+      <h2>작은 친구와 함께하는<br>오늘의 특별한 순간</h2>
+      <p>모두가 행복한 캐릭터를 직접 디자인하고 제작합니다.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#">keyrings</a>
+    <p>© 2026 keyrings. Character for your day.</p>
+  </footer>
+
+  <div class="cart-overlay" aria-hidden="true"></div>
+  <aside class="cart-drawer" aria-hidden="true" aria-label="장바구니">
+    <div class="cart-header">
+      <h2>장바구니 <span class="drawer-count">0</span></h2>
+      <button class="cart-close" aria-label="장바구니 닫기">×</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-empty">장바구니가 비어 있습니다.</div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>합계</span><strong>0원</strong></div>
+      <button class="checkout">결제하기</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
